@@ -10,12 +10,12 @@
 
         <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
 
-            <Image Source="profil.png" 
+            <Image Source="Profil.png" 
            HeightRequest="100" 
            WidthRequest="100" 
            HorizontalOptions="Center" />
 
-            <Label Text="Hoş Geldin 👋"
+            <Label Text="Hoş Geldin Tuğçenur Araz 👋"
            FontSize="24"
            TextColor="{AppThemeBinding Light={StaticResource TextLight}, 
                        Dark={StaticResource TextDark}}"
