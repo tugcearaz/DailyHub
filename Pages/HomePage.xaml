@@ -10,7 +10,7 @@
 
         <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
 
-            <Image Source="Profil.png" 
+            <Image Source="ProfilResmi.png" 
            HeightRequest="100" 
            WidthRequest="100" 
            HorizontalOptions="Center" />
