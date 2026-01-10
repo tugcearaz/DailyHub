@@ -27,9 +27,9 @@
                              Dark={StaticResource TextDark}}"/>
         <Button Text="Haberler" Clicked="GoNews" TextColor="{AppThemeBinding Light={StaticResource TextLight},
                              Dark={StaticResource TextDark}}"/>
-        <Button Text="🌦️ Hava Durumu (MGM)" Clicked="GoWeather" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+        <Button Text="Hava Durumu (MGM)" Clicked="GoWeather" TextColor="{AppThemeBinding Light={StaticResource TextLight},
                              Dark={StaticResource TextDark}}"/>
-        <Button Text="💱 Kurlar" Clicked="GoCurrency" TextColor="{AppThemeBinding Light={StaticResource TextLight},
+        <Button Text="Kurlar" Clicked="GoCurrency" TextColor="{AppThemeBinding Light={StaticResource TextLight},
                              Dark={StaticResource TextDark}}"/>
         <Button Text="Ayarlar" Clicked="GoSettings"/>        
 
